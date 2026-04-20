@@ -1,0 +1,39 @@
+Mood Tracker
+
+Python terminal app that lets you save how you feel during the day using text and emojis.
+
+What it does
+
+You can add a mood
+You can see your moods
+You can exit the app
+
+How to run
+
+Clone the repo
+git clone https://github.com/your-username/mood-tracker.git
+
+Go into folder
+cd mood-tracker
+
+Run it
+python mood_tracker.py
+
+or
+py mood_tracker.py
+
+Example
+
+Feeling: happy
+Emoji: 🙂
+
+It will show:
+
+🙂 happy
+Made with
+
+Python
+
+Idea
+
+Just a simple project to practice basic Python stuff like loops, lists and user input.
